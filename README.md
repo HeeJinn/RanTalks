@@ -1,0 +1,1 @@
+A modern Android companion app that brings a digital twist to physical Jenga by revealing fun, customized questions for every block pulled, built natively with Kotlin, Jetpack Compose, and Material 3 Expressive.
